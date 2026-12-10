@@ -1,0 +1,24 @@
+[device]
+vendor = "Realme"
+platform = "Qualcomm"
+package = "RMX1801Pkg"
+
+[boot_shim]
+requires_kernel_header = true
+
+[uefi_fd]
+base = 0x9FC00000
+size = 0x300000
+
+[boot_image_kernel]
+kernel_compression = "gzip"
+append_dtb = true
+
+[boot_image]
+header_version = 0
+os_version = "10.0.0"
+os_patch_level = "2020-10"
+pagesize = 4096
+kernel_offset = 0x00008000
+ramdisk_offset = 0x01000000
+tags_offset = 0x00000100
