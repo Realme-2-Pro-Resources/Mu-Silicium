@@ -57,3 +57,9 @@
   #
   gSiliciumPkgTokenSpaceGuid.PcdSmbiosProcessorModel|"Snapdragon (TM) 660 @ 2.20 GHz"
   gSiliciumPkgTokenSpaceGuid.PcdSmbiosProcessorPartNumber|"SDM660"
+
+[LibraryClasses]
+  #
+  # ACPI Libraries
+  #
+  AcpiTableUpdateLib|StarlordPkg/Library/AcpiTableUpdateLib/AcpiTableUpdateLib.inf
